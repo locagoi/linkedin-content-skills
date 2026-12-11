@@ -64,6 +64,15 @@ ideate -> hooks -> write-post -> graphic-build -> schedule-post (owner clicks)
              analyze every week -> brain/learnings -> voice.md rules
 ```
 
+## Runs in GTM GOAT
+
+These plays run natively in GTM GOAT; with any agent via the GTM GOAT MCP. They live in the canonical repo [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills):
+
+- [own-post-engagers](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/own-post-engagers): engagers of your own posts into conversations
+- [post-to-pipeline](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/post-to-pipeline): reactors to posts on your topic, LinkedIn plus email
+- [linkedin-weekly-posts](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/linkedin-weekly-posts): weekly posts with evidence and an approval card
+- [thought-leader-engagement](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/thought-leader-engagement): your own reach into meetings, step by step
+
 ## Related repos
 
 [gtm-agent-team](https://github.com/locagoi/gtm-agent-team) (hub, brain and loops) · [gtm-strategy-skills](https://github.com/locagoi/gtm-strategy-skills) (positioning, messaging) · [b2b-sales-skills](https://github.com/locagoi/b2b-sales-skills) (from reply to deal) · [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills) (campaigns) · [lead-research-skills](https://github.com/cegtec/lead-research-skills) · [ai-search-skills](https://github.com/locagoi/ai-search-skills) · [agent-friendly-website](https://github.com/locagoi/agent-friendly-website)

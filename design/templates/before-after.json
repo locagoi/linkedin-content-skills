@@ -1,0 +1,2 @@
+{ "template": "before-after", "use": "A change: what it looked like before and after.", "post": "{{POST_FILE}}", "eyebrow": "{{TOPIC}}", "footer": "{{AUTHOR}}",
+  "blocks": [ { "type": "headline", "text": "{{TITLE}}" }, { "type": "split", "before": { "title": "Before", "text": "{{BEFORE}}" }, "after": { "title": "After", "text": "{{AFTER}}" } } ] }

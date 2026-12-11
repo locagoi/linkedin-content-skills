@@ -1,0 +1,2 @@
+{ "template": "steps", "use": "A process or playbook the reader can copy.", "post": "{{POST_FILE}}", "eyebrow": "{{TOPIC}}", "footer": "{{AUTHOR}}",
+  "blocks": [ { "type": "headline", "text": "{{TITLE}}" }, { "type": "steps", "items": ["{{STEP_1}}", "{{STEP_2}}", "{{STEP_3}}"] } ] }

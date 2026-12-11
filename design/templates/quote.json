@@ -1,0 +1,2 @@
+{ "template": "quote", "use": "A sentence someone said, with permission, or your own line.", "post": "{{POST_FILE}}", "eyebrow": "{{TOPIC}}", "footer": "{{AUTHOR}}",
+  "blocks": [ { "type": "quote", "text": "{{QUOTE}}" }, { "type": "text", "text": "{{CONTEXT}}" } ] }

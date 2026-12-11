@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-content-skills",
+  "owner": { "name": "cegtec" },
+  "description": "LinkedIn content from your own evidence: ideas, hooks, posts, comments, analysis and graphics built in code, with a weekly learning loop.",
+  "plugins": [
+    {
+      "name": "linkedin-content",
+      "source": "./",
+      "description": "Twelve LinkedIn skills that read and write a shared company brain, a graphic renderer with checks, and a weekly loop. Drafts only, the account owner approves every post and comment.",
+      "version": "0.1.0",
+      "author": { "name": "cegtec" }
+    }
+  ]
+}

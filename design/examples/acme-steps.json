@@ -1,0 +1,5 @@
+{ "template": "steps", "post": "acme-post.md", "eyebrow": "Example", "footer": "Acme",
+  "blocks": [
+    { "type": "headline", "text": "We stopped writing posts for the **algorithm**" },
+    { "type": "steps", "items": ["One real story per post", "One question at the end", "Every graphic only uses words from the post"] }
+  ] }

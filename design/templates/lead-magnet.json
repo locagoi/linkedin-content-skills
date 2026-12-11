@@ -1,0 +1,2 @@
+{ "template": "lead-magnet", "use": "Offer an existing resource with a comment keyword in the image (when KEYWORD_PLACEMENT is image).", "post": "{{POST_FILE}}", "eyebrow": "{{TOPIC}}", "footer": "{{AUTHOR}}",
+  "blocks": [ { "type": "headline", "text": "{{WHAT_THE_READER_GETS}}" }, { "type": "steps", "items": ["{{INSIDE_1}}", "{{INSIDE_2}}", "{{INSIDE_3}}"] }, { "type": "keyword", "text": "{{KEYWORD}}" } ] }

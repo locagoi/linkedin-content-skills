@@ -1,0 +1,17 @@
+/* Design tokens. Replace the values with your own brand; every template reads only these.
+   Defaults are neutral on purpose. Keep text and background pairs at a contrast ratio of
+   at least 4.5 (the renderer checks --text on --bg, --muted on --bg and --on-accent on --accent). */
+:root {
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+  --text: #16181d;
+  --muted: #4a505c;
+  --line: #d9dbe0;
+  --accent: #2f5bd3;
+  --on-accent: #ffffff;
+  --highlight: #2f5bd3;
+  --font-display: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --radius: 22px;
+  --pad: 72px;
+}

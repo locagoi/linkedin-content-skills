@@ -1,0 +1,2 @@
+{ "template": "comparison", "use": "Two to four values side by side. Needs a dated source.", "post": "{{POST_FILE}}", "eyebrow": "{{TOPIC}}", "footer": "{{AUTHOR}}",
+  "blocks": [ { "type": "headline", "text": "{{TITLE}}" }, { "type": "compare", "unit": "{{UNIT}}", "bars": [ { "label": "{{A}}", "value": 0 }, { "label": "{{B}}", "value": 0 } ] }, { "type": "source", "text": "{{SOURCE}}", "date": "{{DATE}}" } ] }

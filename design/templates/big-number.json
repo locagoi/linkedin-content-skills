@@ -1,0 +1,2 @@
+{ "template": "big-number", "use": "One number with its base and date. Needs a dated source.", "post": "{{POST_FILE}}", "eyebrow": "{{TOPIC}}", "footer": "{{AUTHOR}}",
+  "blocks": [ { "type": "bignumber", "value": 0, "unit": "{{UNIT}}", "label": "{{WHAT_THE_NUMBER_COUNTS}}" }, { "type": "text", "text": "{{SO_WHAT}}" }, { "type": "source", "text": "{{SOURCE}}", "date": "{{DATE}}" } ] }

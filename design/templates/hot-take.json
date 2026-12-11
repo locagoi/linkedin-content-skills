@@ -1,0 +1,2 @@
+{ "template": "hot-take", "use": "One contrarian thesis, backed by something you lived or measured.", "post": "{{POST_FILE}}", "eyebrow": "{{TOPIC}}", "footer": "{{AUTHOR}}",
+  "blocks": [ { "type": "headline", "text": "{{THESIS_WITH_**HIGHLIGHT**}}" }, { "type": "text", "text": "{{ONE_LINE_OF_EVIDENCE}}" } ] }

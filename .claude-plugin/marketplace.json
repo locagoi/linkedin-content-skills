@@ -6,8 +6,8 @@
     {
       "name": "linkedin-content",
       "source": "./",
-      "description": "Twelve LinkedIn skills that read and write a shared company brain, a graphic renderer with checks, and a weekly loop. Drafts only, the account owner approves every post and comment.",
-      "version": "0.1.0",
+      "description": "Thirteen LinkedIn skills that read and write a shared company brain, a graphic renderer with checks, and a weekly loop. Drafts only, the account owner approves every post and comment.",
+      "version": "0.1.1",
       "author": { "name": "cegtec" }
     }
   ]

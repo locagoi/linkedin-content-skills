@@ -1,7 +1,7 @@
 {
   "name": "linkedin-content",
   "displayName": "LinkedIn Content Skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ideas, hooks, posts, repurposing, comments, analysis, voice profile, writing rules, graphics and scheduling through approval. Drafts only, stored in brain/learnings/.",
   "author": { "name": "cegtec" },
   "keywords": ["linkedin", "content", "hooks", "comments", "graphics", "analytics", "personal-brand"]

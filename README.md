@@ -1,6 +1,6 @@
 # LinkedIn Content Skills: posts, comments and graphics from your own evidence, for Claude Code, Codex and Cursor
 
-**Your coding agent runs the craft of a LinkedIn presence so you only judge and approve.** Twelve skills find ideas in what you actually lived, write hooks and posts in your voice, answer and leave comments, build the graphic in code and learn every week which posts start conversations. Every skill reads the shared company brain first and writes what it learned back. Nothing is published or commented without the account owner's click.
+**Your coding agent runs the craft of a LinkedIn presence so you only judge and approve.** Thirteen skills find ideas in what you actually lived, write hooks and posts in your voice, answer and leave comments, build the graphic in code and learn every week which posts start conversations. Every skill reads the shared company brain first and writes what it learned back. Nothing is published or commented without the account owner's click.
 
 ## Start here
 
@@ -46,6 +46,7 @@
 | Comments | [`comments`](skills/comments/SKILL.md) | reply and comment drafts, each approved |
 | Comments | [`comment-rules`](skills/comment-rules/SKILL.md) | what a comment must and must not be |
 | Learn | [`analyze`](skills/analyze/SKILL.md) | weekly verdicts and one test, at most `MAX_PROPOSALS` decisions |
+| In GTM GOAT | [`linkedin-weekly-posts`](skills/linkedin-weekly-posts/SKILL.md) | the weekly post loop as it runs inside GTM GOAT, mirrored from its catalog |
 
 Plus [`design/`](design/README.md), the graphic renderer with templates and checks, and [`loops/linkedin.md`](loops/linkedin.md), the weekly loop.
 
@@ -66,12 +67,12 @@ ideate -> hooks -> write-post -> graphic-build -> schedule-post (owner clicks)
 
 ## Runs in GTM GOAT
 
-These plays run natively in GTM GOAT; with any agent via the GTM GOAT MCP. They live in the canonical repo [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills):
+The skill [`linkedin-weekly-posts`](skills/linkedin-weekly-posts/SKILL.md) runs natively in GTM GOAT; with any agent via the GTM GOAT MCP. It is mirrored from the GTM GOAT catalog.
+
+Outreach from LinkedIn content runs as plays in [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays):
 
 - [own-post-engagers](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/own-post-engagers): engagers of your own posts into conversations
 - [post-to-pipeline](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/post-to-pipeline): reactors to posts on your topic, LinkedIn plus email
-- [linkedin-weekly-posts](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/linkedin-weekly-posts): weekly posts with evidence and an approval card
-- [thought-leader-engagement](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/thought-leader-engagement): your own reach into meetings, step by step
 
 ## Related repos
 

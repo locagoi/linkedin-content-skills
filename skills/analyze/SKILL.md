@@ -12,7 +12,7 @@ Feeds [`loops/linkedin.md`](../../loops/linkedin.md).
 **Main KPI:** conversations and leads from posts. **Efficiency:** leads per post. Reach and reactions are inputs, not the goal.
 
 ## Steps
-1. **Snapshot** every post with `linkedin_posts_list`: impressions, reactions, comments, reposts, date. Store the raw values; the verdict comes later.
+1. **Snapshot** every post with `linkedin_posts_list`: impressions, reactions, comments, reposts, date. Without the tool, ask the owner to paste them. Store the raw values; the verdict comes later.
 2. **Conversations from posts:** count DMs, comment threads that turned into a talk, and leads that name a post as the source (your CRM's source field). Without attribution the effect is **unclear**, say so.
 3. **Three rules, or the analysis lies:**
    - **Relative, not raw.** Compare each post to the median of your posts within `BASELINE_WINDOW_DAYS` days around it. Raw, older posts always win when reach shifts, and the lesson becomes "it used to be better" instead of "this feature carries".

@@ -12,7 +12,7 @@ If a file, a setting or a tool is missing, say so in one line and go on with wha
 ## Before the first sentence
 1. **The scene comes from real life.** A post tells something the author lived or decided: a person in a moment, a conflict, an outcome. Pull it from `brain/meetings/`, `brain/decisions/` or the author's notes of the last days. The draft names its source in the head (`source:`). An idea the owner types counts as a source (`source: owner, <date>`); if the moment is missing, ask one question and never fill the gap yourself. No source, no story; no story, no post. "Nothing due" is a valid result.
 2. **The strategy decides what about.** Check the topic against your content pillars in `brain/company/messaging.md`. A post that pays into none of them is not a post for this channel.
-3. **Check for repeats** with `linkedin_posts_list` (without the tool: ask for the last posts) and your drafts: the same argument twice costs more trust than it earns reach.
+3. **Check for repeats** with `linkedin_posts_list` (without the tool: use the posts in the voice profile) and your drafts: the same argument twice costs more trust than it earns reach.
 
 ## Write
 - **Hook first.** Run [`hooks`](../hooks/SKILL.md): `HOOK_VARIANTS` variants (default five, change in kpis.md), pick one with a reason.
@@ -27,7 +27,7 @@ If a file, a setting or a tool is missing, say so in one line and go on with wha
 Build one with [`graphic-build`](../graphic-build/SKILL.md): a template from `design/templates/`, words only from the post, numbers only with a dated source. Render, fix every finding, look at it with the checklist.
 
 ## Hand over
-**Without GTM GOAT:** save the post to `drafts/<YYYY-MM-DD>-<slug>.md` with `source:` in the head, show the text and stop here. The owner posts it.
+**Without GTM GOAT:** save the post to `drafts/<YYYY-MM-DD>-<slug>.md` with `source:` in the head, show the text and skip to "Store the result". The owner posts it.
 
 **With GTM GOAT:**
 1. `linkedin_post_draft_create` with text and image (check the current image limits with `find_tools`; PNG is the safe default).

@@ -1,8 +1,28 @@
 # LinkedIn Content Skills: posts, comments and graphics from your own evidence, for Claude Code, Codex and Cursor
 
+> Deutsch: [README.de.md](README.de.md)
+
 **Your coding agent runs the craft of a LinkedIn presence so you only judge and approve.** Thirteen skills find ideas in what you actually lived, write hooks and posts in your voice, answer and leave comments, build the graphic in code and learn every week which posts start conversations. Every skill reads the shared company brain first and writes what it learned back. Nothing is published or commented without the account owner's click.
 
-## Start here
+## Start here: a first draft without an account
+
+All you need is Claude Code, Codex or Cursor. No sign-up, no API key.
+
+1. **Install the skills.**
+   - **Claude Code:** `/plugin marketplace add locagoi/linkedin-content-skills`, then `/plugin install linkedin-content@linkedin-content-skills`. Or copy `skills/*` into `.claude/skills/` of your project.
+   - **Codex and Cursor:** clone the repo next to your project and add one line to `AGENTS.md` (Codex) or a rule in `.cursor/rules/` (Cursor): "For LinkedIn work, read and follow `linkedin-content-skills/skills/<name>/SKILL.md`."
+2. **Run `voice-profile`** and paste two or three of your own posts. Your agent writes your voice to `brain/company/voice.md`.
+3. **Run `write-post`** with an idea, even half a sentence. You get a draft as a file. Where a number or story has no source, the skill leaves it out or asks.
+
+You post it yourself. When you want more:
+
+- **Numbers and stories:** put the ones you may use, each with a source, into `brain/company/evidence.md`.
+- **Your settings:** `MAX_LINE_CHARS`, `MIN_POSTS_PER_ARM`, `BASELINE_WINDOW_DAYS`, `KEYWORD_PLACEMENT` and the others go into `brain/company/kpis.md`; until then the skills ask.
+- **Graphics:** set up the renderer once, see [`design/README.md`](design/README.md).
+
+## Connect tools (optional)
+
+Without tools you paste posts, comments and numbers, and you publish by hand. With them the agent does it for you, through approval cards.
 
 1. **Sign up for GTM GOAT** to create post drafts, schedule them through an approval card, read post analytics and handle comments through MCP: [app.cegtec.net/register](https://app.cegtec.net/register?utm_source=github&utm_medium=repo&utm_campaign=linkedin-content-skills)
 2. **Connect your agent.** Sign in runs through OAuth in the browser on first use. Clients without OAuth use the workspace key from **Extensions** in the web app ([docs](https://www.cegtec.net/en/gtm-goat/docs/interfaces/connecting-agents/?utm_source=github&utm_medium=repo&utm_campaign=linkedin-content-skills)). Then connect your LinkedIn account in the web app.
@@ -21,12 +41,6 @@
    { "mcpServers": { "gtm-goat": { "url": "https://app.cegtec.net/api/mcp" } } }
    ```
 3. **Optional: Research Agent** for background on companies and public topics: sign up at [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=linkedin-content-skills) and connect it as described in [lead-research-skills](https://github.com/cegtec/lead-research-skills).
-4. **Install the skills.**
-   - **Claude Code:** `/plugin marketplace add locagoi/linkedin-content-skills`, then `/plugin install linkedin-content@linkedin-content-skills`. Or copy `skills/*` into `.claude/skills/` of your project.
-   - **Codex and Cursor:** clone the repo next to your project and add one line to `AGENTS.md` (Codex) or a rule in `.cursor/rules/` (Cursor): "For LinkedIn work, read and follow `linkedin-content-skills/skills/<name>/SKILL.md`."
-5. **Fill your voice and evidence.** Run `voice-profile` once; put the numbers and stories you may use, each with a source, into `brain/company/evidence.md`. Set your placeholders and choices (`MAX_LINE_CHARS`, `MIN_POSTS_PER_ARM`, `BASELINE_WINDOW_DAYS`, `KEYWORD_PLACEMENT`, ...) in `brain/company/kpis.md`; until then the skills ask.
-6. **Set up the graphics engine** (optional): see [`design/README.md`](design/README.md).
-7. **First command:** `ideate`, then `write-post` on the idea you approve.
 
 > This describes a way of working, not a promise of reach or results.
 

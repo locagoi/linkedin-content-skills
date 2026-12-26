@@ -10,12 +10,12 @@ Before anything else read `brain/company/` (positioning, ICP, personas, messagin
 Rules for every comment: [`comment-rules`](../comment-rules/SKILL.md). A comment is final (in practice it cannot be taken back), so it is never posted without the owner's yes.
 
 ## Track A: replies under your own posts
-1. Open comments with `linkedin_own_post_comments_open`.
-2. Draft a reply per comment: short, personal, about that comment. Queue it with `queue_linkedin_comment_reply`; the owner approves.
+1. Open comments with `linkedin_own_post_comments_open`. Without the tool, ask the owner to paste them.
+2. Draft a reply per comment: short, personal, about that comment. Queue it with `queue_linkedin_comment_reply`; the owner approves. Without the tool, hand over the text; the owner posts it.
 3. Measure the reply time against `REPLY_WITHIN_HOURS`.
 
 ## Track B: comments under other people's posts
-1. **Find** posts on your topics (`linkedin_posts_search`, keywords from `brain/company/messaging.md`), sorted by engagement.
+1. **Find** posts on your topics (`linkedin_posts_search`, keywords from `brain/company/messaging.md`), sorted by engagement. Without the tool, ask the owner for links or texts.
 2. **Filter:** your language, at most `MAX_POST_AGE_HOURS` old, minimum engagement, no bait, no repost, no job post, no author you commented on in the last `COMMENT_COOLDOWN_DAYS` days.
 3. **At most `MAX_COMMENT_SUGGESTIONS_PER_DAY` suggestions,** each on a short approval card: author with context and post link, the comment text, approve or discard.
 4. **Draft, then check hard:** a checker passes only what keeps the rules. Nothing worth saying: **skip**.

@@ -2,7 +2,7 @@
 
 > Deutsch: [README.de.md](README.de.md)
 
-**Your coding agent runs the craft of a LinkedIn presence so you only judge and approve.** Thirteen skills find ideas in what you actually lived, write hooks and posts in your voice, answer and leave comments, build the graphic in code and learn every week which posts start conversations. Every skill reads the shared company brain first and writes what it learned back. Nothing is published or commented without the account owner's click.
+**Your coding agent runs the craft of a LinkedIn presence so you only judge and approve.** Thirteen skills find ideas in what you actually lived, write hooks and posts in your voice, answer and leave comments, build the graphic in code and learn every week which posts start conversations. The skills read a shared company brain first and write what they learned back. Nothing is published or commented without the account owner's click.
 
 ## Start here: a first draft without an account
 
@@ -12,12 +12,12 @@ All you need is Claude Code, Codex or Cursor. No sign-up, no API key.
    - **Claude Code:** `/plugin marketplace add locagoi/linkedin-content-skills`, then `/plugin install linkedin-content@linkedin-content-skills`. Or copy `skills/*` into `.claude/skills/` of your project.
    - **Codex and Cursor:** clone the repo next to your project and add one line to `AGENTS.md` (Codex) or a rule in `.cursor/rules/` (Cursor): "For LinkedIn work, read and follow `linkedin-content-skills/skills/<name>/SKILL.md`."
 2. **Run `voice-profile`** and paste two or three of your own posts. Your agent writes your voice to `brain/company/voice.md`.
-3. **Run `write-post`** with an idea, even half a sentence. You get a draft as a file. Where a number or story has no source, the skill leaves it out or asks.
+3. **Run `write-post`** with an idea, even half a sentence. You get a draft as a file in `drafts/`. A number without a source stays out; if the story is missing, the skill asks one question.
 
 You post it yourself. When you want more:
 
 - **Numbers and stories:** put the ones you may use, each with a source, into `brain/company/evidence.md`.
-- **Your settings:** `MAX_LINE_CHARS`, `MIN_POSTS_PER_ARM`, `BASELINE_WINDOW_DAYS`, `KEYWORD_PLACEMENT` and the others go into `brain/company/kpis.md`; until then the skills ask.
+- **Your settings:** `MAX_LINE_CHARS`, `MIN_POSTS_PER_ARM`, `BASELINE_WINDOW_DAYS`, `KEYWORD_PLACEMENT` and the others go into `brain/company/kpis.md`. Some have defaults; tell your agent the others when it needs them.
 - **Graphics:** set up the renderer once, see [`design/README.md`](design/README.md).
 
 ## Connect tools (optional)
